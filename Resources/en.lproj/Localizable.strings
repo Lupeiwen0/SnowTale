@@ -1,0 +1,210 @@
+/* action */
+"action.ok" = "OK";
+"action.pause" = "Pause";
+"action.pauseSnow" = "Pause Snowfall";
+"action.quit" = "Quit SnowTale";
+"action.resume" = "Resume";
+"action.resumeSnow" = "Resume Snowfall";
+
+/* app */
+"app.alreadyRunning" = "SnowTale is already running. Look for the snowflake in the menu bar.";
+
+/* buddy */
+"buddy.clear" = "Remove All: %@";
+"buddy.count" = "%@ Count";
+"buddy.elf" = "Elf";
+"buddy.enabled" = "Show Desktop Companions";
+"buddy.gingerbread" = "Gingerbread";
+"buddy.penguin" = "Penguin";
+"buddy.polarBear" = "Polar Bear";
+"buddy.puppy" = "Puppy";
+"buddy.reindeer" = "Reindeer";
+"buddy.section" = "Desktop Companions";
+
+/* cli */
+"cli.building" = "❄︎ Building SnowTale…";
+"cli.cache.private" = "The cache directory must be private and owned by the current user: %@";
+"cli.menu" = "   Click the snowflake for settings. Right-click for quick actions.";
+"cli.notRunning" = "❄︎ SnowTale is not running.";
+"cli.rebuilt" = "❄︎ Build complete. Run winter-is-coming to start.";
+"cli.snow" = "   Snow collects on windows, the Dock, and the bottom of the screen.";
+"cli.started" = "❄︎ SnowTale is running. Look for the snowflake in the menu bar.";
+"cli.stopHint" = "   To stop SnowTale: winter-is-coming stop";
+"cli.stopped" = "❄︎ SnowTale stopped.";
+"cli.sweeping" = "   When the ground fills up, the snowplow clears it automatically.";
+"cli.toolchain.missing" = "Swift was not found. Install the Xcode Command Line Tools:\n\n  xcode-select --install\n";
+"cli.unknown" = "Unknown command: %@\nUsage: winter-is-coming [start|stop|app|rebuild]";
+
+/* dmg */
+"dmg.blocked" = "If macOS blocks SnowTale, stop the installation.";
+"dmg.install" = "Drag SnowTale into Applications to install.";
+"dmg.local" = "Local test build";
+"dmg.official" = "Get the signed and notarized build from the project’s Releases page.";
+"dmg.title" = "SnowTale · A Snowy Desktop";
+
+/* dock */
+"dock.error.children" = "Could not read Dock items (AXError %lld)";
+"dock.error.list" = "The Dock has no AXList (roles: %@)";
+"dock.error.permission" = "Accessibility permission has not been granted";
+"dock.error.process" = "The Dock process could not be found";
+"dock.log.estimated" = "Estimated position x=%1$lld, width=%2$lld, top=%3$lld";
+"dock.log.exact" = "Found exact position x=%1$lld, width=%2$lld, top=%3$lld";
+"dock.log.ignored" = "Ignored (hidden or not at the bottom of the screen); frame: %@";
+"dock.log.message" = "❄︎ Dock: %@";
+"dock.log.missing" = "Position unavailable: %@";
+"dock.permission.hint" = "For precise Dock positioning, allow SnowTale under System Settings → Privacy & Security → Accessibility. The Dock position is currently estimated.";
+
+/* general */
+"general.app" = "App";
+"general.disabled" = "Off";
+"general.display" = "Display & Energy";
+"general.dockEnabled" = "Active";
+"general.dockEstimated" = "Estimated";
+"general.dockMagnification" = "Drop Snow When Dock Magnifies";
+"general.dockPrecision" = "Precise Dock Positioning";
+"general.frameRate" = "Animation Frame Rate";
+"general.frameRate.automatic" = "Automatic (Recommended)";
+"general.frameRate.automatic.detail" = "%1$lld FPS for background snow, up to %2$lld FPS during interaction. Follows macOS Low Power Mode.";
+"general.frameRate.fixed.detail" = "Targets %lld FPS on the desktop and in the screen saver.";
+"general.frameRate.fps30" = "Fixed 30 FPS";
+"general.frameRate.fps60" = "Fixed 60 FPS";
+"general.frameRate.lowPower" = "Energy Saver";
+"general.frameRate.lowPower.detail" = "%1$lld FPS for background snow, up to %2$lld FPS during interaction, with fewer effects.";
+"general.frameRate.systemLowPower.detail" = "macOS Low Power Mode is on. Background snow targets %1$lld FPS, up to %2$lld FPS during interaction.";
+"general.fullscreen" = "Snow Over Full-Screen Apps";
+"general.language" = "App Language";
+"general.language.system" = "Follow System";
+"general.login" = "Open at Login";
+"general.systemSettings" = "System Settings…";
+
+/* lights */
+"lights.enabled" = "Show String Lights";
+"lights.palette" = "Color Palette";
+"lights.palette.candy" = "Candy";
+"lights.palette.classic" = "Classic";
+"lights.palette.ice" = "Ice";
+"lights.palette.warm" = "Warm Glow";
+"lights.section" = "String Lights";
+"lights.speed" = "Twinkle Speed";
+"lights.speed.fast" = "Fast";
+"lights.speed.gentle" = "Gentle";
+"lights.speed.lively" = "Lively";
+"lights.speed.slow" = "Slow";
+
+/* music */
+"music.controls" = "Playback";
+"music.credits" = "Music Credits";
+"music.credits.body" = "The built-in Christmas tracks are by Kevin MacLeod (incompetech.com) and licensed under Creative Commons Attribution 4.0 International.\n\n%@\n\nLicense: https://creativecommons.org/licenses/by/4.0/\n\nChoose Import Music to add MP3, M4A, or WAV files from your Mac.";
+"music.credits.title" = "Built-In Music & Credits";
+"music.import" = "Import Music";
+"music.import.title" = "Choose Audio Files (MP3, M4A, WAV)";
+"music.local" = "Local Music";
+"music.next" = "Next Track";
+"music.nowPlaying" = "Now Playing · %@";
+"music.pause" = "Pause Playback";
+"music.play" = "Play";
+"music.playlist" = "Playlist";
+"music.previous" = "Previous Track";
+"music.shuffle" = "Shuffle";
+"music.track.deckTheHalls" = "Deck the Halls";
+"music.track.jingleBells" = "Jingle Bells";
+"music.track.license" = "Kevin MacLeod · CC BY 4.0";
+"music.track.silentNight" = "Silent Night";
+"music.track.sugarPlum" = "Dance of the Sugar Plum Fairy";
+"music.track.weWishYou" = "We Wish You a Merry Christmas";
+"music.unavailable" = "Built-In Music Unavailable";
+"music.unavailable.hint" = "Build the app bundle or choose Import Music.";
+"music.volume" = "Volume";
+
+/* panel */
+"panel.close" = "Close Settings";
+"panel.stats" = "Flakes %1$@    ·    Snowmen %2$@    ·    Plow Runs %3$@";
+"panel.status.active" = "Snowing";
+"panel.status.fullscreen" = "Hidden in Full Screen";
+"panel.status.paused" = "Paused";
+"panel.tabs" = "SnowTale Settings Tabs";
+"panel.title" = "SnowTale Settings";
+
+/* plow */
+"plow.interval" = "Automatic Interval";
+"plow.preview" = "Live Preview";
+"plow.section" = "Snowplow";
+"plow.speed" = "Plow Speed";
+"plow.speed.value" = "%.1f×";
+"plow.style" = "Style";
+"plow.style.gingerbread" = "Gingerbread";
+"plow.style.ice" = "Ice Crystal";
+"plow.style.red" = "Christmas Red";
+"plow.style.yellow" = "Classic Yellow";
+
+/* saver */
+"saver.cabin" = "Christmas Cabin";
+"saver.christmas" = "🎄 Merry Christmas";
+"saver.christmasEve" = "🎄 Happy Christmas Eve · Silent Night";
+"saver.defaultMessage" = "🎄 Christmas Cabin · SnowTale";
+"saver.exitHint" = "Move the pointer or press any key to return to the desktop · SnowTale";
+"saver.idle" = "Start When Idle";
+"saver.manual" = "Manually Only";
+"saver.preview" = "Preview";
+"saver.section" = "Screen Saver";
+
+/* sleigh */
+"sleigh.bells" = "Play Sleigh Bells";
+"sleigh.interval" = "Flight Interval";
+"sleigh.launch" = "Fly Now";
+"sleigh.launchSanta" = "Santa";
+"sleigh.reindeer" = "Reindeer";
+"sleigh.santa" = "Include Santa on Scheduled Flights";
+"sleigh.section" = "Reindeer & Sleigh";
+
+/* snow */
+"snow.actions" = "Quick Actions";
+"snow.autoPlow" = "Automatic Plowing";
+"snow.burst" = "Burst";
+"snow.burst.accessibility" = "Trigger a Snow Burst";
+"snow.depth" = "Snow Depth";
+"snow.depth.value" = "%lld pt";
+"snow.dock" = "Snow on Dock";
+"snow.intensity" = "Intensity";
+"snow.intensity.blizzard" = "Blizzard";
+"snow.intensity.flurries" = "Flurries";
+"snow.intensity.heavy" = "Heavy";
+"snow.intensity.light" = "Light";
+"snow.intensity.medium" = "Medium";
+"snow.interaction" = "Accumulation & Interaction";
+"snow.makeSnowman" = "Snowman";
+"snow.makeSnowman.accessibility" = "Build a Snowman";
+"snow.plowNow" = "Plow Now";
+"snow.section" = "Snowfall";
+"snow.shake" = "Shake Off";
+"snow.size" = "Flake Size";
+"snow.size.fine" = "Fine";
+"snow.size.fluffy" = "Fluffy";
+"snow.size.large" = "Large";
+"snow.size.light" = "Light";
+"snow.size.medium" = "Medium";
+"snow.snowballs" = "Snowballs & Snowmen";
+"snow.wind" = "Wind";
+"snow.wind.calm" = "Calm";
+"snow.wind.left" = "Left";
+"snow.wind.right" = "Right";
+"snow.wind.strongLeft" = "Strong Left";
+"snow.wind.strongRight" = "Strong Right";
+"snow.windows" = "Snow on Windows";
+
+/* tab */
+"tab.festive" = "Festive";
+"tab.general" = "General";
+"tab.music" = "Music";
+"tab.snow" = "Snow";
+
+/* tree */
+"tree.add" = "Add a Tree";
+"tree.clear" = "Clear";
+"tree.enabled" = "Show Christmas Trees";
+"tree.placement" = "Placement";
+"tree.placement.both" = "Both";
+"tree.placement.bottom" = "Bottom of Screen";
+"tree.placement.dock" = "Beside the Dock";
+"tree.quantity" = "Trees";
+"tree.section" = "Christmas Trees";

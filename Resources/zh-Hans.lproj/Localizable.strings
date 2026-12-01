@@ -1,0 +1,210 @@
+/* action */
+"action.ok" = "好的";
+"action.pause" = "暂停";
+"action.pauseSnow" = "暂停下雪";
+"action.quit" = "退出 SnowTale";
+"action.resume" = "继续";
+"action.resumeSnow" = "继续下雪";
+
+/* app */
+"app.alreadyRunning" = "SnowTale 已在运行。请查看菜单栏的雪花图标。";
+
+/* buddy */
+"buddy.clear" = "清除%@";
+"buddy.count" = "%@数量";
+"buddy.elf" = "小精灵";
+"buddy.enabled" = "显示桌面伙伴";
+"buddy.gingerbread" = "姜饼人";
+"buddy.penguin" = "企鹅";
+"buddy.polarBear" = "北极熊";
+"buddy.puppy" = "小狗";
+"buddy.reindeer" = "麋鹿";
+"buddy.section" = "桌面伙伴";
+
+/* cli */
+"cli.building" = "❄︎ 正在编译 SnowTale……";
+"cli.cache.private" = "缓存目录必须是当前用户的私有目录：%@";
+"cli.menu" = "   单击雪花打开设置，右键单击打开快捷菜单。";
+"cli.notRunning" = "❄︎ SnowTale 未在运行。";
+"cli.rebuilt" = "❄︎ 已重新编译，运行 winter-is-coming 即可启动。";
+"cli.snow" = "   雪会堆在窗口顶部、程序坞和屏幕底部。";
+"cli.started" = "❄︎ SnowTale 已启动。请查看菜单栏的雪花图标。";
+"cli.stopHint" = "   随时停止：winter-is-coming stop";
+"cli.stopped" = "❄︎ SnowTale 已停止。";
+"cli.sweeping" = "   地面积雪堆满后，铲雪车会自动清理。";
+"cli.toolchain.missing" = "未找到 Swift 编译器，请先安装 Xcode 命令行工具：\n\n  xcode-select --install\n";
+"cli.unknown" = "未知命令：%@\n用法：winter-is-coming [start|stop|app|rebuild]";
+
+/* dmg */
+"dmg.blocked" = "如果 macOS 阻止打开 SnowTale，请停止安装。";
+"dmg.install" = "将 SnowTale 拖入「应用程序」以完成安装。";
+"dmg.local" = "本机测试版";
+"dmg.official" = "请从项目发布页获取已签名并通过 Apple 公证的版本。";
+"dmg.title" = "SnowTale · 冬日桌面飘雪";
+
+/* dock */
+"dock.error.children" = "无法读取程序坞子元素（AXError %lld）";
+"dock.error.list" = "程序坞子元素中没有 AXList（角色：%@）";
+"dock.error.permission" = "未获得辅助功能权限";
+"dock.error.process" = "未找到程序坞进程";
+"dock.log.estimated" = "估算位置 x=%1$lld，宽度=%2$lld，顶部=%3$lld";
+"dock.log.exact" = "已精准定位 x=%1$lld，宽度=%2$lld，顶部=%3$lld";
+"dock.log.ignored" = "已忽略（不在屏幕底部或已自动隐藏），区域：%@";
+"dock.log.message" = "❄︎ 程序坞：%@";
+"dock.log.missing" = "未找到位置：%@";
+"dock.permission.hint" = "如需精确定位程序坞，请在「系统设置 → 隐私与安全性 → 辅助功能」中允许 SnowTale。目前使用估算位置。";
+
+/* general */
+"general.app" = "应用";
+"general.disabled" = "已关闭";
+"general.display" = "显示与节能";
+"general.dockEnabled" = "已开启";
+"general.dockEstimated" = "估算位置";
+"general.dockMagnification" = "Dock 放大震落积雪";
+"general.dockPrecision" = "精确定位 Dock";
+"general.frameRate" = "动画帧率";
+"general.frameRate.automatic" = "自动（推荐）";
+"general.frameRate.automatic.detail" = "常驻飘雪为 %1$lld FPS，交互时最高 %2$lld FPS。跟随 macOS 低耗电模式。";
+"general.frameRate.fixed.detail" = "桌面动画与屏保的目标帧率均为 %lld FPS。";
+"general.frameRate.fps30" = "固定 30 FPS";
+"general.frameRate.fps60" = "固定 60 FPS";
+"general.frameRate.lowPower" = "节能模式";
+"general.frameRate.lowPower.detail" = "常驻飘雪为 %1$lld FPS，交互时最高 %2$lld FPS，并减少特效。";
+"general.frameRate.systemLowPower.detail" = "macOS 低耗电模式已开启。常驻飘雪为 %1$lld FPS，交互时最高 %2$lld FPS。";
+"general.fullscreen" = "全屏上方下雪";
+"general.language" = "界面语言";
+"general.language.system" = "跟随系统";
+"general.login" = "登录时打开";
+"general.systemSettings" = "系统设置…";
+
+/* lights */
+"lights.enabled" = "显示顶部彩灯";
+"lights.palette" = "配色";
+"lights.palette.candy" = "糖果";
+"lights.palette.classic" = "经典";
+"lights.palette.ice" = "冰晶";
+"lights.palette.warm" = "暖光";
+"lights.section" = "彩灯";
+"lights.speed" = "闪烁频率";
+"lights.speed.fast" = "快速";
+"lights.speed.gentle" = "舒缓";
+"lights.speed.lively" = "轻快";
+"lights.speed.slow" = "慢速";
+
+/* music */
+"music.controls" = "播放控制";
+"music.credits" = "音乐鸣谢";
+"music.credits.body" = "内置圣诞音乐由 Kevin MacLeod（incompetech.com）创作，使用知识共享署名 4.0 国际许可协议。\n\n%@\n\n许可协议：https://creativecommons.org/licenses/by/4.0/\n\n选择「导入音乐」可添加本机的 MP3、M4A 或 WAV 文件。";
+"music.credits.title" = "内置圣诞配乐与开源鸣谢";
+"music.import" = "导入音乐";
+"music.import.title" = "选择本地圣诞歌曲（MP3 / M4A / WAV）";
+"music.local" = "本地音乐";
+"music.next" = "下一首";
+"music.nowPlaying" = "正在播放 · %@";
+"music.pause" = "暂停播放";
+"music.play" = "播放";
+"music.playlist" = "播放列表";
+"music.previous" = "上一首";
+"music.shuffle" = "随机播放";
+"music.track.deckTheHalls" = "Deck the Halls · 装饰大厅";
+"music.track.jingleBells" = "Jingle Bells · 铃儿响叮当";
+"music.track.license" = "Kevin MacLeod · CC BY 4.0";
+"music.track.silentNight" = "Silent Night · 平安夜";
+"music.track.sugarPlum" = "糖梅仙子舞曲";
+"music.track.weWishYou" = "We Wish You a Merry Christmas · 祝你圣诞快乐";
+"music.unavailable" = "未找到内置音频资源";
+"music.unavailable.hint" = "请构建应用程序包，或选择「导入音乐」。";
+"music.volume" = "音量";
+
+/* panel */
+"panel.close" = "关闭面板";
+"panel.stats" = "落雪 %1$@    ·    雪人 %2$@    ·    铲雪 %3$@";
+"panel.status.active" = "正在飘雪";
+"panel.status.fullscreen" = "全屏时隐藏";
+"panel.status.paused" = "已暂停";
+"panel.tabs" = "SnowTale 设置分类";
+"panel.title" = "SnowTale 设置";
+
+/* plow */
+"plow.interval" = "自动间隔";
+"plow.preview" = "实时预览";
+"plow.section" = "铲雪车";
+"plow.speed" = "推车速度";
+"plow.speed.value" = "%.1f×";
+"plow.style" = "涂装";
+"plow.style.gingerbread" = "姜饼糖";
+"plow.style.ice" = "冰晶雪";
+"plow.style.red" = "圣诞红";
+"plow.style.yellow" = "经典黄";
+
+/* saver */
+"saver.cabin" = "圣诞木屋";
+"saver.christmas" = "🎄 圣诞快乐 · Merry Christmas";
+"saver.christmasEve" = "🎄 平安夜快乐 · Silent Night";
+"saver.defaultMessage" = "🎄 温馨圣诞木屋 · SnowTale";
+"saver.exitHint" = "移动鼠标或按任意键返回桌面 · SnowTale";
+"saver.idle" = "空闲时启动";
+"saver.manual" = "仅手动";
+"saver.preview" = "预览";
+"saver.section" = "屏幕保护程序";
+
+/* sleigh */
+"sleigh.bells" = "播放铃声";
+"sleigh.interval" = "飞行间隔";
+"sleigh.launch" = "立即出发";
+"sleigh.launchSanta" = "召唤圣诞老人";
+"sleigh.reindeer" = "放飞驯鹿";
+"sleigh.santa" = "定时带上圣诞老人";
+"sleigh.section" = "驯鹿与雪橇";
+
+/* snow */
+"snow.actions" = "快捷操作";
+"snow.autoPlow" = "自动铲雪";
+"snow.burst" = "暴雪爆发";
+"snow.burst.accessibility" = "触发暴雪爆发";
+"snow.depth" = "积雪厚度";
+"snow.depth.value" = "%lld pt";
+"snow.dock" = "Dock 积雪";
+"snow.intensity" = "下雪强度";
+"snow.intensity.blizzard" = "暴雪";
+"snow.intensity.flurries" = "微雪";
+"snow.intensity.heavy" = "大雪";
+"snow.intensity.light" = "小雪";
+"snow.intensity.medium" = "中雪";
+"snow.interaction" = "积雪与互动";
+"snow.makeSnowman" = "堆个雪人";
+"snow.makeSnowman.accessibility" = "堆一个雪人";
+"snow.plowNow" = "立即铲雪";
+"snow.section" = "降雪";
+"snow.shake" = "摇落积雪";
+"snow.size" = "雪花大小";
+"snow.size.fine" = "细雪";
+"snow.size.fluffy" = "蓬松";
+"snow.size.large" = "鹅毛";
+"snow.size.light" = "轻盈";
+"snow.size.medium" = "适中";
+"snow.snowballs" = "雪球与雪人";
+"snow.wind" = "风力风向";
+"snow.wind.calm" = "无风";
+"snow.wind.left" = "左风";
+"snow.wind.right" = "右风";
+"snow.wind.strongLeft" = "强左风";
+"snow.wind.strongRight" = "强右风";
+"snow.windows" = "窗口积雪";
+
+/* tab */
+"tab.festive" = "节日";
+"tab.general" = "通用";
+"tab.music" = "音乐";
+"tab.snow" = "雪景";
+
+/* tree */
+"tree.add" = "加一棵";
+"tree.clear" = "清除";
+"tree.enabled" = "显示圣诞树";
+"tree.placement" = "摆放位置";
+"tree.placement.both" = "两处都显示";
+"tree.placement.bottom" = "屏幕底部";
+"tree.placement.dock" = "Dock 两侧";
+"tree.quantity" = "调整数量";
+"tree.section" = "圣诞树";

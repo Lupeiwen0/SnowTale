@@ -1,0 +1,38 @@
+{
+  "name": "snowtale",
+  "version": "1.6.0",
+  "description": "SnowTale — desktop snow, winter decorations, and companions for macOS 13.0+.",
+  "bin": {
+    "snowtale": "bin/cli.js",
+    "winter-is-coming": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "Sources/",
+    "Resources/",
+    "assets/",
+    "build.sh",
+    "make-app.sh",
+    "make-dmg.sh",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "snowtale",
+    "snow",
+    "macos",
+    "desktop",
+    "desktop-pet",
+    "christmas",
+    "spritekit",
+    "swift"
+  ],
+  "license": "MIT"
+}

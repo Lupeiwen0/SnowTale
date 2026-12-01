@@ -1,0 +1,17 @@
+# Local compiled binary & build artifacts
+/WinterIsComing
+/.snowtale-build.*/
+/.snowtale-dmg.*/
+/SnowTale.dmg
+/SnowTale-*.dmg
+/snowtale-*.tgz
+*.app/
+*.dSYM/
+*_rw.dmg
+
+# macOS & editor files
+.DS_Store
+*.new
+.vscode/
+.idea/
+node_modules/
